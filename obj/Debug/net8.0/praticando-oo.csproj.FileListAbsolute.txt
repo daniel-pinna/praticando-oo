@@ -1,0 +1,14 @@
+/home/daniel/projetcs/alura/csharp/praticando-oo/bin/Debug/net8.0/praticando-oo
+/home/daniel/projetcs/alura/csharp/praticando-oo/bin/Debug/net8.0/praticando-oo.deps.json
+/home/daniel/projetcs/alura/csharp/praticando-oo/bin/Debug/net8.0/praticando-oo.runtimeconfig.json
+/home/daniel/projetcs/alura/csharp/praticando-oo/bin/Debug/net8.0/praticando-oo.dll
+/home/daniel/projetcs/alura/csharp/praticando-oo/bin/Debug/net8.0/praticando-oo.pdb
+/home/daniel/projetcs/alura/csharp/praticando-oo/obj/Debug/net8.0/praticando-oo.GeneratedMSBuildEditorConfig.editorconfig
+/home/daniel/projetcs/alura/csharp/praticando-oo/obj/Debug/net8.0/praticando-oo.AssemblyInfoInputs.cache
+/home/daniel/projetcs/alura/csharp/praticando-oo/obj/Debug/net8.0/praticando-oo.AssemblyInfo.cs
+/home/daniel/projetcs/alura/csharp/praticando-oo/obj/Debug/net8.0/praticando-oo.csproj.CoreCompileInputs.cache
+/home/daniel/projetcs/alura/csharp/praticando-oo/obj/Debug/net8.0/praticando-oo.dll
+/home/daniel/projetcs/alura/csharp/praticando-oo/obj/Debug/net8.0/refint/praticando-oo.dll
+/home/daniel/projetcs/alura/csharp/praticando-oo/obj/Debug/net8.0/praticando-oo.pdb
+/home/daniel/projetcs/alura/csharp/praticando-oo/obj/Debug/net8.0/praticando-oo.genruntimeconfig.cache
+/home/daniel/projetcs/alura/csharp/praticando-oo/obj/Debug/net8.0/ref/praticando-oo.dll
